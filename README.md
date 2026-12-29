@@ -1,3 +1,7 @@
+<img width="1593" height="974" alt="Screenshot_29-12-2026_13523_localhost" src="https://github.com/user-attachments/assets/a2dda29b-e540-426d-a4af-3d39862d99a1" />
+<img width="1691" height="1126" alt="Screenshot_29-12-2026_13426_localhost" src="https://github.com/user-attachments/assets/f915027a-feb3-41c8-bfcf-c31408db03a1" />
+<img width="1945" height="1127" alt="Screenshot_29-12-2026_13340_localhost" src="https://github.com/user-attachments/assets/af839104-9383-4bfd-900e-4bac25499582" />
+<img width="2394" height="1140" alt="Screenshot_29-12-2026_1335_localhost" src="https://github.com/user-attachments/assets/9d3b0eae-e893-4fa7-881e-baa6c5efc9fb" />
 # GenAI Reliability Checker 🛡️
 
 > **An evidence-based factual verification, contradiction detection, and hallucination-risk scoring engine for Generative AI outputs.**
